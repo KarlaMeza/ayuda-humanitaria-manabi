@@ -1,0 +1,260 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-14T14:52:54.143Z",
+  "item": {
+    "title": "Ayuda humanitaria · Manabí",
+    "subtitle": "Control de entregas · DRP"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "dashboard",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "orbit",
+        "name": "Orbit",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "b1f08d1ae1edc2a5fffdd2a98ddf95a4c3024681684a5923f027f4b6a7278a7d",
+        "guidance": "# Orbit\n\n## Overview\n\nFor apps about the earth seen from above: satellite and aerial imagery, remote sensing, change detection, weather and climate layers. The imagery is the subject and the page gets out of its way. A ground station: warm black, square edges, measurements in a monospace.\n\n## Colors\n\nWarm black with warm off-white text and one orange signal in dark mode; a sky blue marks information where the design states it. Light mode is warm paper with a burnt-orange accent, a black header and orange figures on it.\n\n## Typography\n\nOne sans at a medium weight, with a monospace for every measurement: dates of capture, resolutions, areas, index values. Panel and block titles are small capitals. Every image has a date and a sensor. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a floating layout that leaves imagery dominant, with capture dates in a footer `steps` selector.\n\n## Elevation & Depth\n\nFlat hairline surfaces with no shadow. Floating panels are translucent with a light blur over the imagery.\n\n## Shapes\n\nSquare corners throughout; chips stay fully round.\n\n## Components\n\n- **KPI:** area changed, date of the latest capture, cloud cover, with units.\n- **List:** scenes or sites, with the capture date as the subtitle; a `trend` shows an index over time.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nImagery is the basemap. Keep overlays to outlines and thin lines, and give a changed area one clear color.\n\n## Do's and Don'ts\n\n- Do state the capture date and sensor.\n- Do let imagery fill as much of the page as the preset allows.\n- Don't tint the imagery with opaque fills.\n- Don't use orange for anything but the signal.",
+        "tokens": {
+          "light": {
+            "background": "#efebe4",
+            "surface": "#f8f5ef",
+            "surfaceRaised": "#e2ddd3",
+            "foreground": "#0d0b08",
+            "foregroundMuted": "#534f48",
+            "border": "#cbc5ba",
+            "accent": "#b84a0c",
+            "accentHover": "#a2410b",
+            "accentActive": "#8c3809",
+            "accentLabel": "#ffffff",
+            "chrome": "#0d0b08",
+            "chromeText": "#efebe4",
+            "chromeAccent": "#f97c3d"
+          },
+          "dark": {
+            "background": "#030201",
+            "surface": "#0d0b08",
+            "surfaceRaised": "#171410",
+            "foreground": "#efebe4",
+            "foregroundMuted": "#9c9890",
+            "border": "#2a2621",
+            "accent": "#f97c3d",
+            "accentHover": "#fa8c54",
+            "accentActive": "#fa9b6c",
+            "accentLabel": "#070201",
+            "info": "#6db0f4"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 13,
+            "headingSize": 14,
+            "titleSize": 24,
+            "lineHeight": 1.45,
+            "titleWeight": 500,
+            "titleLetterSpacing": -0.04
+          },
+          "spacing": {
+            "gap": 10,
+            "padding": 16
+          },
+          "radius": 0,
+          "overlay": {
+            "opacity": 0.9,
+            "blur": 10
+          },
+          "chart": {
+            "light": [
+              "#b84a0c",
+              "#3377be",
+              "#6b7f09",
+              "#8e5bab",
+              "#148a53",
+              "#af4f71",
+              "#00829a",
+              "#4f0d00"
+            ],
+            "dark": [
+              "#f97c3d",
+              "#3fc0f2",
+              "#cab043",
+              "#8f9cf5",
+              "#92c268",
+              "#e490d0",
+              "#48cba1",
+              "#ea9892"
+            ]
+          },
+          "style": {
+            "panels": "rail",
+            "titles": "caps",
+            "figures": "mono"
+          }
+        }
+      },
+      "overrides": {
+        "dark": {
+          "background": "#071120",
+          "surface": "#0d1c30",
+          "surfaceRaised": "#142842",
+          "foreground": "#edf5ff",
+          "foregroundMuted": "#a6bbd4",
+          "border": "#263d59",
+          "accent": "#38bdf8",
+          "accentHover": "#67d5ff",
+          "accentActive": "#0ea5e9",
+          "accentLabel": "#071120",
+          "chrome": "#09182a",
+          "chromeText": "#edf5ff",
+          "chromeAccent": "#38bdf8"
+        },
+        "typography": {
+          "fontFamily": "Segoe UI, Arial, sans-serif",
+          "bodySize": 14,
+          "titleSize": 26
+        },
+        "radius": 12,
+        "style": {
+          "panels": "rail",
+          "depth": "flat",
+          "titles": "plain",
+          "figures": "plain",
+          "figureTone": "accent"
+        }
+      }
+    },
+    "layout": {
+      "left": {
+        "hidden": false,
+        "width": "380px",
+        "title": "Entregas y territorio",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "aid-filters"
+          },
+          {
+            "type": "customMount",
+            "id": "aid-records"
+          }
+        ]
+      },
+      "footer": {
+        "hidden": false,
+        "height": "155px",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "aid-metrics"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "default-home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "default-scale-bar",
+        "type": "scaleBar",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "elementStyles": [
+      {
+        "id": "aid-filter-fit",
+        "selector": "#app-mount-aid-filters",
+        "declarations": {
+          "overflow-x": "auto",
+          "padding": "4px",
+          "box-sizing": "border-box",
+          "max-width": "100%"
+        }
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "humanitarian-control",
+        "label": "Filtros, indicadores y guardado en ArcGIS",
+        "bundlePath": "./runtime/behaviors/humanitarian-control-572e97cf6c07e0a0.js",
+        "sourceSha256": "572e97cf6c07e0a0c866f1ca6817c9d7a03318810f783b336ca2b74f364e88a0",
+        "modulePaths": [
+          "esri/Graphic",
+          "esri/geometry/operators/unionOperator",
+          "esri/layers/FeatureLayer"
+        ],
+        "config": {
+          "layerId": "1a275023ec3-layer-11"
+        },
+        "mounts": [
+          "aid-filters",
+          "aid-records",
+          "aid-metrics"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-14T16:46:46.870Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "adbb7e1c-4fe0-4d08-874a-d766d07c2118",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://glxecuador.maps.arcgis.com",
+      "mapId": "output-7b7c5e37-617a-45e1-a424-226042d4c0ee",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-14T14:58:24.592Z",
+      "sourceItem": {
+        "itemId": "586c1b4e653347bf982c5fcd1a0dbf6b",
+        "portalUrl": "https://glxecuador.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 586c1b4e653347bf982c5fcd1a0dbf6b at https://glxecuador.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}

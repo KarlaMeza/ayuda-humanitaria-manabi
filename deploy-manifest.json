@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-12-14T14:58:24.592Z",
+  "title": "Ayuda humanitaria · Manabí",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-14T14-52-54-adbb7e1c-4fe0-4d08-874a-d766d07c2118/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://glxecuador.maps.arcgis.com",
+  "appId": "Wam1ev79EURRfh0J",
+  "deploymentUrl": "https://karlameza.github.io/ayuda-humanitaria-manabi/"
+}
